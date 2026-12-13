@@ -16,7 +16,7 @@ date: 2026-12-13
 
 ## Status and scope
 
-This is an independent community RFC proposal, not an IETF RFC, ratified standard, certification or claim of priority over prior research. Proposed publication license: CC BY 4.0 for specification prose; Apache-2.0 for accompanying reference implementation and schemas if separately released. No license grant is asserted by this draft. Third-party specifications retain their own terms.
+This is an independent community RFC proposal, not an IETF RFC, ratified standard, certification or claim of priority over prior research. License: the specification prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Accompanying reference implementations and schemas, if separately released, are proposed under Apache-2.0. Third-party specifications retain their own terms.
 
 ## Abstract
 
